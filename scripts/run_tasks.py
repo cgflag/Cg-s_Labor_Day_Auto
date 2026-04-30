@@ -41,7 +41,7 @@ def main() -> None:
 
     root = Path(__file__).resolve().parents[1]
     config = load_task_config(root)
-    task_type = config["task_type"].strip()
+    task_type = os.getenv("TASK_TYPE", "").strip() or config["task_type"].strip()
     model = config["model"].strip()
     api_base_url = str(config.get("api_base_url", "https://api.siliconflow.cn/v1")).rstrip("/")
 
