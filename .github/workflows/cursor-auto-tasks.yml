@@ -2,7 +2,8 @@ name: auto-llm-tasks
 
 on:
   schedule:
-    - cron: "0 1 * * *" # 北京时间 09:00
+    - cron: "17 1 * * *" # 北京时间 09:17
+    - cron: "17 13 * * *" # 北京时间 21:17
   workflow_dispatch:
 
 permissions:
